@@ -1,0 +1,5 @@
+Guia de comandos - Ficha 1
+
+pwd - Mostra diretório de trabalho atual
+ls - lista os os conteúdos (ficheiros e pastas) do diretório
+cd - permite mudar de diretório
