@@ -1,5 +1,4 @@
-Guia de comandos - Introdução aos Computadores - UPCA
-
+Guia de Comandos - IC - LEDIA (UPCA)
 
 Elementos do Grupo:
 Esdras Silvério Santos
