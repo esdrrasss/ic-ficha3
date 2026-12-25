@@ -1,4 +1,4 @@
-Guia de comandos - IC LEDIA
+Guia de comandos - Introdução aos Computadores - UPCA
 
 
 Elementos do Grupo:
