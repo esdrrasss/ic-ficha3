@@ -1,0 +1,6 @@
+Comandos da Ficha 2 - Máquinas Virtuais
+
+
+sudo apt update - Atualiza de pactoes disponíveis
+sudo reboot - Reinicia o Ubuntu
+lsblk -f - Mostra os discos, partições e sistemas de ficheiros
