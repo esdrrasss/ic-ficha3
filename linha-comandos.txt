@@ -3,3 +3,11 @@ Guia de comandos - Ficha 1
 pwd - Mostra diretório de trabalho atual
 ls - Mostra a lista os os conteúdos (ficheiros e pastas) do diretório atual
 cd - permite mudar de diretório
+
+Comandos Git:
+
+git clone - copia um repositório remoto para o computador
+git push - envia commits locais para o repositório remoto
+git pull - obtém e integra alterações do repositório remoto
+
+Alan Turing - Atualização do guia de comandos Git
